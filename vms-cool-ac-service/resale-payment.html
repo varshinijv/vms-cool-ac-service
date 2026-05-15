@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Payment | VMS Cool Resales</title>
+  <meta name="description" content="Seller payment step after uploading resale photos." />
+  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="icon" href="assets/favicon.png" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand" aria-label="VMS Cool">
+        <div class="brand-mark" aria-hidden="true">❄️</div>
+        <div>
+          <div class="brand-name">VMS Cool</div>
+          <div class="brand-sub">AC • Refrigerator • Washing Machine</div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="navMenu" type="button">☰</button>
+        <ul class="nav-list" id="navMenu">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="services.html">Services</a></li>
+          <li><a class="nav-link" href="resale.html">Resales</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-title">Resale Payment</h1>
+        <p class="page-sub">This is a demo payment page. Replace the button link with your real payment gateway.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid" style="grid-template-columns: 1.15fr .85fr;">
+          <div>
+            <div class="form-card">
+              <div class="section-header" style="margin-bottom: 10px;">
+                <h2 class="section-title" style="font-size: 22px;">Order Summary</h2>
+                <p class="section-sub">Captured from upload step (demo).</p>
+              </div>
+
+              <div class="summary" id="summary" style="display:grid; gap: 10px;">
+                <div class="feature" style="margin:0;">Appliance: <strong id="sAppliance">-</strong></div>
+                <div class="feature" style="margin:0;">Brand/Model: <strong id="sModel">-</strong></div>
+                <div class="feature" style="margin:0;">Condition: <strong id="sCondition">-</strong></div>
+                <div class="feature" style="margin:0;">Expected Price: ₹<strong id="sPrice">-</strong></div>
+                <div class="feature" style="margin:0;">Area: <strong id="sArea">-</strong></div>
+                <div class="feature" style="margin:0;">Seller Phone: <strong id="sPhone">-</strong></div>
+                <div class="feature" style="margin:0;">Description: <strong id="sDesc">-</strong></div>
+              </div>
+
+              <div class="divider" role="separator" style="margin: 16px 0;"></div>
+
+              <div>
+                <div class="info-title" style="margin-bottom: 8px;">Choose Payment</div>
+                <button class="btn btn-primary w-full" type="button" id="payBtn">Pay Now (Demo)</button>
+                <p class="fineprint" style="margin-top: 10px;">
+                  Payment not processed in demo. When you integrate a real gateway,
+                  you can use the query params to create an order on your server.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="info-card">
+              <div class="info-title">After payment</div>
+              <p class="footer-text" style="margin:0;">We will contact the seller for further steps and verification (in real system).</p>
+              <div class="divider" role="separator" style="margin: 14px 0;"></div>
+              <div class="info-title">Need help?</div>
+              <a class="btn btn-ghost" style="width:100%;" href="contact.html">Contact VMS Cool</a>
+            </div>
+
+            <div class="info-card" style="margin-top: 14px;">
+              <div class="info-title">Tip</div>
+              <p class="footer-text" style="margin:0;">Replace “Pay Now (Demo)” with Razorpay/PayU/UPI link.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">VMS Cool</div>
+        <div class="footer-text">Air Conditioner • Refrigerator • Washing Machine Service & Resales</div>
+      </div>
+      <div class="footer-links" aria-label="Footer links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="resale.html">Resales</a>
+      </div>
+      <div class="footer-contact">
+        <div><strong>City:</strong> Puducherry</div>
+        <div><strong>Phone:</strong> <a href="tel:+919940934790">+91 9940934790</a></div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> VMS Cool. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+  <script>
+    (function(){
+      const qs = new URLSearchParams(window.location.search);
+
+      const setText = (id, val) => {
+        const el = document.getElementById(id);
+        if(!el) return;
+        el.textContent = val ? val : '-';
+      };
+
+      setText('sAppliance', qs.get('applianceType'));
+      setText('sModel', qs.get('brandModel'));
+      setText('sCondition', qs.get('condition'));
+      setText('sPrice', qs.get('price'));
+      setText('sArea', qs.get('area'));
+      setText('sPhone', qs.get('sellerPhone'));
+      setText('sDesc', qs.get('desc'));
+
+      const payBtn = document.getElementById('payBtn');
+      if(payBtn){
+        payBtn.addEventListener('click', () => {
+          alert('Demo: Payment is not connected. Integrate your payment gateway here.');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
+

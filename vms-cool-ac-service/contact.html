@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact | VMS Cool AC Service</title>
+  <meta name="description" content="Book service or enquire for resales with VMS Cool in Puducherry." />
+  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="icon" href="assets/favicon.png" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand" aria-label="VMS Cool">
+        <div class="brand-mark" aria-hidden="true">❄️</div>
+        <div>
+          <div class="brand-name">VMS Cool</div>
+          <div class="brand-sub">AC • Refrigerator • Washing Machine</div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="navMenu" type="button">
+          ☰
+        </button>
+        <ul class="nav-list" id="navMenu">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="services.html">Services</a></li>
+          <li><a class="nav-link" href="resale.html">Resales</a></li>
+          <li><a class="nav-link nav-cta" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-title">Book Service / Enquire</h1>
+        <p class="page-sub">Fill the form and we’ll prepare a message for WhatsApp. You can also call directly.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <div class="section-header" style="margin-bottom: 1rem;">
+              <h2 class="section-title">Quick Contact</h2>
+              <p class="section-sub">Puducherry • Phone/WhatsApp: +91 9940934790</p>
+            </div>
+
+            <div class="contact-quick">
+              <a class="btn btn-primary" href="tel:+919940934790">Call Now</a>
+              <a class="btn btn-ghost" id="whatsAppLink" href="#">WhatsApp</a>
+            </div>
+
+            <div class="info-card">
+              <div class="info-title">What to include</div>
+              <ul class="list list-tight">
+                <li>Appliance type (AC / Refrigerator / Washing Machine)</li>
+                <li>Brand + model (if available)</li>
+                <li>Issue description</li>
+                <li>Preferred time to visit</li>
+              </ul>
+            </div>
+          </div>
+
+          <div>
+            <form class="form-card" id="contactForm">
+              <div class="form-row">
+                <label for="name">Your Name</label>
+                <input id="name" name="name" type="text" placeholder="Enter your name" required />
+              </div>
+
+              <div class="form-row">
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" placeholder="WhatsApp number" required />
+              </div>
+
+              <div class="form-row">
+                <label for="appliance">Appliance</label>
+                <select id="appliance" name="appliance" required>
+                  <option value="">Select</option>
+                  <option value="Air Conditioner (AC)">Air Conditioner (AC)</option>
+                  <option value="Refrigerator">Refrigerator</option>
+                  <option value="Washing Machine">Washing Machine</option>
+                  <option value="Resales Enquiry">Resales Enquiry</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <label for="model">Brand / Model (optional)</label>
+                <input id="model" name="model" type="text" placeholder="e.g., Samsung 1.5 ton" />
+              </div>
+
+              <div class="form-row">
+                <label for="issue">Issue / Requirement</label>
+                <textarea id="issue" name="issue" rows="5" placeholder="Describe the issue or what you want to buy" required></textarea>
+              </div>
+
+              <div class="form-row">
+                <label for="area">Area (Puducherry)</label>
+                <input id="area" name="area" type="text" placeholder="e.g., Lawspet, Mudaliarpet" required />
+              </div>
+
+              <div class="form-row">
+                <label for="time">Preferred Time (optional)</label>
+                <input id="time" name="time" type="text" placeholder="e.g., Today evening" />
+              </div>
+
+              <button class="btn btn-primary w-full" type="submit">Generate WhatsApp Message</button>
+              <p class="fineprint">No data is sent anywhere automatically—this page just prepares your WhatsApp message.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">VMS Cool</div>
+        <div class="footer-text">Air Conditioner • Refrigerator • Washing Machine Service & Resales</div>
+      </div>
+      <div class="footer-links" aria-label="Footer links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="resale.html">Resales</a>
+      </div>
+      <div class="footer-contact">
+        <div><strong>City:</strong> Puducherry</div>
+        <div><strong>Phone:</strong> <a href="tel:+919940934790">+91 9940934790</a></div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> VMS Cool. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
+

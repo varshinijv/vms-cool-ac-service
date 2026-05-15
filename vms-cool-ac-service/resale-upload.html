@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resale Upload | VMS Cool</title>
+  <meta name="description" content="Upload photos and details for appliance resales. Then proceed to payment." />
+  <link rel="stylesheet" href="assets/style.css" />
+  <link rel="icon" href="assets/favicon.png" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand" aria-label="VMS Cool">
+        <div class="brand-mark" aria-hidden="true">❄️</div>
+        <div>
+          <div class="brand-name">VMS Cool</div>
+          <div class="brand-sub">AC • Refrigerator • Washing Machine</div>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="navMenu" type="button">☰</button>
+        <ul class="nav-list" id="navMenu">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="services.html">Services</a></li>
+          <li><a class="nav-link" href="resale.html">Resales</a></li>
+          <li><a class="nav-link nav-cta" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-title">Upload Resale Details</h1>
+        <p class="page-sub">Seller can add photos and item details. This demo stores images locally in your browser only (no server upload).</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid" style="grid-template-columns: 1.2fr .8fr;">
+          <div>
+            <div class="form-card">
+              <form id="uploadForm">
+                <div class="form-row">
+                  <label for="applianceType">Appliance Type</label>
+                  <select id="applianceType" name="applianceType" required>
+                    <option value="">Select</option>
+                    <option value="Air Conditioner (AC)">Air Conditioner (AC)</option>
+                    <option value="Refrigerator">Refrigerator</option>
+                    <option value="Washing Machine">Washing Machine</option>
+                  </select>
+                </div>
+
+                <div class="form-row">
+                  <label for="brandModel">Brand / Model (optional)</label>
+                  <input id="brandModel" name="brandModel" type="text" placeholder="e.g., Samsung 1.5 ton, Whirlpool 190L" />
+                </div>
+
+                <div class="form-row">
+                  <label for="condition">Condition</label>
+                  <select id="condition" name="condition" required>
+                    <option value="">Select</option>
+                    <option value="Excellent">Excellent</option>
+                    <option value="Good">Good</option>
+                    <option value="Average">Average</option>
+                  </select>
+                </div>
+
+                <div class="form-row">
+                  <label for="price">Expected Price</label>
+                  <input id="price" name="price" type="number" min="0" step="1" required placeholder="e.g., 18000" />
+                </div>
+
+                <div class="form-row">
+                  <label for="area2">Area (Puducherry)</label>
+                  <input id="area2" name="area2" type="text" required placeholder="e.g., Lawspet" />
+                </div>
+
+                <div class="form-row">
+                  <label for="desc">Description</label>
+                  <textarea id="desc" name="desc" rows="4" required placeholder="Write issues if any, warranty status, year of purchase, etc."></textarea>
+                </div>
+
+                <div class="form-row">
+                  <label for="sellerPhone">Seller Phone</label>
+                  <input id="sellerPhone" name="sellerPhone" type="tel" required placeholder="WhatsApp number" />
+                </div>
+
+                <div class="form-row">
+                  <label for="photos">Upload Photos</label>
+                  <input id="photos" name="photos" type="file" accept="image/*" multiple required />
+                  <p class="fineprint" style="margin-top: 2px;">Max 6 photos recommended. (Local preview only.)</p>
+                </div>
+
+                <div id="preview" class="preview-grid" aria-live="polite" aria-label="Photo preview"></div>
+
+                <div class="form-row" style="margin-bottom:0;">
+                  <button class="btn btn-primary w-full" type="submit">Proceed to Payment</button>
+                  <p class="fineprint">After payment, seller details can be reviewed (demo flow).</p>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div>
+            <div class="info-card">
+              <div class="info-title">Payment Note</div>
+              <p class="footer-text" style="margin:0;">This site includes a sample payment page using a placeholder. Replace it with your real payment gateway link (Razorpay/PayU/etc.).</p>
+              <div class="divider" role="separator" style="margin: 14px 0;"></div>
+              <div class="info-title">Privacy</div>
+              <p class="footer-text" style="margin:0;">No upload to server in this demo. Photos stay in your browser for preview.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">VMS Cool</div>
+        <div class="footer-text">Air Conditioner • Refrigerator • Washing Machine Service & Resales</div>
+      </div>
+      <div class="footer-links" aria-label="Footer links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="resale.html">Resales</a>
+      </div>
+      <div class="footer-contact">
+        <div><strong>City:</strong> Puducherry</div>
+        <div><strong>Phone:</strong> <a href="tel:+919940934790">+91 9940934790</a></div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> VMS Cool. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+  <script>
+    // Local preview + prepare payment redirect
+    (function(){
+      const form = document.getElementById('uploadForm');
+      const photos = document.getElementById('photos');
+      const preview = document.getElementById('preview');
+
+      let photoFiles = [];
+
+      function renderPreview(files){
+        preview.innerHTML = '';
+        const max = Math.min(files.length, 6);
+        for(let i=0;i<max;i++){
+          const f = files[i];
+          const wrap = document.createElement('div');
+          wrap.className = 'preview-tile';
+          const img = document.createElement('img');
+          img.alt = 'Uploaded photo preview';
+          wrap.appendChild(img);
+          preview.appendChild(wrap);
+          const reader = new FileReader();
+          reader.onload = () => { img.src = reader.result; };
+          reader.readAsDataURL(f);
+        }
+      }
+
+      if(photos){
+        photos.addEventListener('change', (e)=>{
+          photoFiles = Array.from(e.target.files || []);
+          renderPreview(photoFiles);
+        });
+      }
+
+      if(form){
+        form.addEventListener('submit', (e)=>{
+          e.preventDefault();
+
+          const data = {
+            applianceType: form.applianceType.value,
+            brandModel: form.brandModel.value || '',
+            condition: form.condition.value,
+            price: form.price.value,
+            area: form.area2.value,
+            desc: form.desc.value,
+            sellerPhone: form.sellerPhone.value
+          };
+
+          // In real system, send photos+data to server and create a payment/order.
+          // Here we just redirect to a payment page with query params.
+          const qs = new URLSearchParams(data).toString();
+          window.location.href = `resale-payment.html?${qs}`;
+        });
+      }
+    })();
+  </script>
+
+  <style>
+    .preview-grid{ display:grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 14px; }
+    .preview-tile{ border-radius: 16px; overflow:hidden; border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.03); aspect-ratio: 1/1; display:flex; align-items:center; justify-content:center; }
+    .preview-tile img{ width:100%; height:100%; object-fit:cover; }
+  </style>
+</body>
+</html>
+
